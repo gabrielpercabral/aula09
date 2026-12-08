@@ -18,6 +18,6 @@ print("\n")
 # Printar separadamente o nome, a média e o status de cada aluno?
 # 1.
 for i in range(3):
-    print(f"O nome do{i}° aluno: {turma[i]["nome"]}"),
-    print(f"O nome do{i}° aluno: {turma[i]["media"]}")
-    print(f"O nome do{i}° aluno: {turma[i]["status"]}")
+    print(f"O nome do{i + 1}° aluno: {turma[i]["nome"]}"),
+    print(f"O nome do{i + 1}° aluno: {turma[i]["media"]}")
+    print(f"O nome do{i + 1}° aluno: {turma[i]["status"]}")
